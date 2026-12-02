@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-primary: #006a37;
+  --color-primary-container: #008647;
+  --color-on-primary-container: #f6fff4;
+  --color-primary-fixed-dim: #6ddc91;
+  --color-primary-fixed: #89f9ab;
+  --color-background: #f8faf9;
+  --color-surface-container: #eceeed;
+  --color-surface-container-high: #e6e9e8;
+  --color-surface-container-highest: #e1e3e2;
+  --color-surface-container-low: #f2f4f3;
+  --color-on-surface: #191c1c;
+  --color-on-surface-variant: #3e4a3f;
+  --color-outline-variant: #bdcabc;
+  --color-outline: #6e7a6f;
+  
+  --color-secondary-container: #dfe0e0;
+  --color-on-secondary-container: #616363;
+  
+  --color-tertiary-fixed-dim: #c8c6c6;
+  --color-tertiary: #5c5c5c;
+  --color-on-tertiary: #ffffff;
+  
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(189, 202, 188, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(0, 106, 55, 0.05);
+  }
+  
+  .glass-card-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .glass-card-hover:hover {
+    background: rgba(255, 255, 255, 0.85);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -8px rgba(0, 106, 55, 0.15);
+  }
+
+  .scroll-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scroll-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .hero-gradient {
+    background: linear-gradient(135deg, #006a37 0%, #008647 100%);
+  }
+}
+
